@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.chapteronce",
+  "appName": "ChapterOnce",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

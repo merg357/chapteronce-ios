@@ -10,7 +10,7 @@ import StoreKit
 /// app, and any failure degrades to the honest "unavailable" state, exactly
 /// like Billing.java.
 final class StoreKitManager {
-    static let productIDs = ["pro_unlock"]
+    static let productIDs = ["chapteronce_pro_unlock"]
 
     /// Called on the main queue with the state JSON string whenever it changes.
     var onState: ((String) -> Void)?

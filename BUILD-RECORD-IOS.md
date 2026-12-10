@@ -15,3 +15,5 @@ Stage: BUILDING (advanced from NOT STARTED on 2026-12-09, ios-port-push-daily).
 
 ## Open items (next step)
 1. ASC app record (web UI only) → pro_unlock product → signed build → TestFlight → screenshots/metadata → submit.
+
+- ASC app record CREATED 2026-12-09: **6845273044** (ChapterOnce, bundle com.mergifystudios.chapteronce) — via scripted ASC web session (tunnel route, asc_create_app_tun2.py); verified by ASC API GET /v1/apps.

@@ -102,7 +102,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 <header id="appbar">
   <div class="mark">C</div>
   <div><div class="t">ChapterOnce</div><div class="s">Your private reading log</div></div>
-  <button id="prochip" data-act="goto-pro">PRO · $0.99</button>
+  <button id="prochip" data-act="goto-pro">INCLUDED</button>
 </header>
 
 <main>
@@ -140,16 +140,11 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     <p class="small"><b>Private by construction:</b> there is no account, no server, and no ads — and the app has <b>no internet permission at all</b>, so your library physically cannot leave this phone through the app. There are no friends, no recommendations, and no store links. Your reading is not content.</p>
   </div>
 
-  <div class="grid2">
-    <div class="card" style="margin:0">
-      <h3>Free</h3><div class="pill">FREE, FOREVER</div>
-      <p class="small">Up to 10 books<br>Session timer + page logging<br>Reading streaks<br>Basic stats<br>Ratings + finish notes</p>
+  <div class="card">
+      <h3>Everything is included</h3><div class="pill" style="background:var(--accent);color:var(--accent-ink)">FULL EDITION</div>
+      <p class="small">Unlimited library<br>Session timer + page logging<br>Reading streaks<br>Favorite quotes collection<br>Full stats — month &amp; year<br>CSV export<br>Backup &amp; restore<br>Ratings + finish notes</p>
+      <p class="small muted">No in-app purchases, nothing held back.</p>
     </div>
-    <div class="card" style="margin:0">
-      <h3>Pro</h3><div class="pill" style="background:var(--accent);color:var(--accent-ink)">$0.99 · ONE TIME</div>
-      <p class="small">Unlimited library<br>Favorite quotes collection<br>Full stats — month &amp; year<br>CSV export<br>Backup &amp; restore</p>
-    </div>
-  </div>
 
   <div class="card">
     <h3 style="font-family:Sora">How to use it</h3>
@@ -159,8 +154,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <li><b>Read with the timer.</b> Open the book and tap Start session. The timer survives the app being closed — stop it when you stop reading and enter the page you reached.</li>
       <li><b>Or log pages directly.</b> No timer? Enter the page you reached and the minutes if you know them.</li>
       <li><b>Watch the streak.</b> Any logged day keeps the streak alive. The ring on this page fills across your week.</li>
-      <li><b>Finish it.</b> Mark Finished, give it stars, and write the note future-you will want. Pro keeps a quotes collection for the lines worth saving.</li>
-      <li><b>Take your data with you.</b> Pro exports CSV and full backups. A backup restores exactly — and a file that is not a ChapterOnce backup is rejected, never merged.</li>
+      <li><b>Finish it.</b> Mark Finished, give it stars, and write the note future-you will want. Keep a quotes collection for the lines worth saving.</li>
+      <li><b>Take your data with you.</b> Export CSV and full backups. A backup restores exactly — and a file that is not a ChapterOnce backup is rejected, never merged.</li>
     </ol>
     <p class="tiny muted">ChapterOnce is a personal record-keeping tool. It does not sell books, recommend books, or connect you to other readers.</p>
   </div>
@@ -227,7 +222,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <label>Page (optional)</label><input id="qpage" type="number" inputmode="numeric" min="0">
       <button class="btn block" data-act="add-quote" style="margin-top:10px">Save quote</button>
     </div>
-    <p class="small muted" id="quotelock" style="display:none">The quotes collection is Pro. <button data-act="goto-pro" style="color:var(--accent); font-weight:700; min-height:32px">See Pro — $0.99 once</button></p>
+    <p class="small muted" id="quotelock" style="display:none">The quotes collection is included.</p>
   </div>
 </section>
 
@@ -242,29 +237,24 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <div class="card" id="fullstats">
     <h3 style="font-family:Sora">Full stats</h3>
     <div id="fsbody"></div>
-    <p class="small muted" id="fslock">Full stats — per-month and per-year tables, format split, average rating — are Pro. <button data-act="goto-pro" style="color:var(--accent); font-weight:700; min-height:32px">See Pro — $0.99 once</button></p>
+    <p class="small muted" id="fslock" style="display:none">Full stats are included.</p>
   </div>
 </section>
 
 <!-- ============ MORE ============ -->
 <section class="view" id="v-more">
   <div class="card" id="procard" style="margin-top:14px">
-    <h3 style="font-family:Sora">ChapterOnce Pro</h3>
-    <p class="small" id="proline">Unlimited library, the quotes collection, full stats, CSV export, and backup &amp; restore — <b>$0.99, one time</b>. No subscription, ever.</p>
-    <p class="small muted" id="billingnote"></p>
-    <div class="row">
-      <button class="btn" id="buybtn" data-act="buy">Unlock Pro · $0.99</button>
-      <button class="btn ghost" data-act="restore-purchase">Restore purchase</button>
-    </div>
-    <p class="small" id="unlockline" style="margin-top:10px"></p>
+    <h3 style="font-family:Sora">ChapterOnce — Full Edition</h3>
+    <p class="small" id="proline">Everything is included: unlimited library, the quotes collection, full stats, CSV export, and backup &amp; restore. No in-app purchases, nothing held back.</p>
+    <p class="small" id="unlockline" style="margin-top:10px">Everything is included — no in-app purchases, nothing held back.</p>
   </div>
   <div class="card">
     <h3>Your data</h3>
     <p class="small muted">Everything lives on this phone. Exports are files you create, saved to the app's downloads folder.</p>
     <div class="row wrap">
-      <button class="btn ghost" data-act="export-csv">Export CSV (Pro)</button>
-      <button class="btn ghost" data-act="backup">Back up (Pro)</button>
-      <button class="btn ghost" data-act="restore-open">Restore (Pro)</button>
+      <button class="btn ghost" data-act="export-csv">Export CSV</button>
+      <button class="btn ghost" data-act="backup">Back up</button>
+      <button class="btn ghost" data-act="restore-open">Restore backup</button>
     </div>
     <input type="file" id="restorefile" accept="application/json,.json" style="display:none">
   </div>
@@ -380,8 +370,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 "use strict";
 /* ================= ChapterOnce — private reading log =================
    State: localStorage 'chapteronce_v1' {books, sessions, theme, openOn}
-   Pro: billing-owned mirror 'chapteronce_pro' (synced from StoreKit;
-   with no store reachable the honest state stays locked). */
+   Pro: FULL EDITION (2026-12-17) — $0.99 paid-upfront; everything is
+   included, isPro pinned true, no purchase/restore/promo flow. */
 var LS='chapteronce_v1', LSP='chapteronce_pro';
 var COLORS=['#B3541E','#7A4E2D','#4E6E58','#33526B','#5B4A8A','#8A3B4E','#2E6E6A','#6B6135'];
 var STATUS_LABEL={want:'Want to read',reading:'Reading',finished:'Finished',aside:'Set aside'};
@@ -394,7 +384,7 @@ var S=load();
 S.promo=null; S.promoAtt={n:0,until:0}; /* iOS: promo grant pinned null (no promo entry on iOS) */
 if(!S.remind||typeof S.remind!=='object')S.remind={on:false,time:'19:00'}; if(typeof S.remind.time!=='string'||!/^\d{2}:\d{2}$/.test(S.remind.time))S.remind.time='19:00'; S.remind.on=!!S.remind.on;
 function save(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){} syncReminder()}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true}
 function setPro(v){try{localStorage.setItem(LSP,v?'1':'0')}catch(e){}}
 
 /* ---------- promo codes: REMOVED on iOS (Jim's 2026-12-02 ruling —
@@ -403,7 +393,7 @@ function setPro(v){try{localStorage.setItem(LSP,v?'1':'0')}catch(e){}}
    path has no writer on this platform. The stubs below keep the
    shipped core's remaining references inert. ---------- */
 function promoGranted(){return false}
-function proSource(){if(window.__billing&&window.__billing.owned)return 'store';try{if(localStorage.getItem(LSP)==='1')return 'store'}catch(e){}return null}
+function proSource(){return 'store'}
 /* ---- Daily reading reminder (v1.0.1 add): the setting lives in the store;
    the schedule lives in native SharedPreferences + AlarmManager (the fleet
    pattern — re-armed on launch, on every save, and after each firing). The
@@ -464,7 +454,7 @@ function renderLibrary(){
   $('booklist').innerHTML=list.map(function(b){var p=bookProgress(b);
     return '<button class="book" data-open="'+b.id+'"><span class="tile" style="background:'+b.color+'">'+esc((b.title||'?').trim().charAt(0).toUpperCase())+'</span><span style="flex:1"><b>'+esc(b.title)+'</b><br><span class="small muted">'+esc(b.author||'Unknown author')+' · '+esc(b.format)+'</span><br><span class="pill '+b.status+'">'+STATUS_LABEL[b.status]+'</span> <span class="small muted">'+p+(b.totalUnits?' / '+b.totalUnits:'')+' '+unitLabel(b)+'</span>'+(b.rating?'<span class="small" style="color:var(--accent)"> '+'★'.repeat(b.rating)+'</span>':'')+'</span></button>'}).join('');
   $('libempty').style.display=list.length?'none':'';
-  $('libfoot').textContent=isPro()?S.books.length+' book'+(S.books.length===1?'':'s')+' in your library':S.books.length+' of 10 free books used';
+  $('libfoot').textContent=S.books.length+' book'+(S.books.length===1?'':'s')+' in your library';
   document.querySelectorAll('#booklist [data-open]').forEach(function(el){el.addEventListener('click',function(){openBook(el.dataset.open)})});
 }
 function renderBook(){
@@ -507,23 +497,14 @@ function renderStats(){
 }
 function renderMore(){
   var pro=isPro(),chip=$('prochip');
-  chip.textContent=pro?'PRO · OWNED':'PRO · $0.99';chip.classList.toggle('owned',pro);
-  $('buybtn').style.display=pro?'none':'';
-  $('unlockline').textContent=pro?'Unlock: Pro — App Store purchase':'';
-  $('proline').innerHTML=pro?'Pro is unlocked on this device. Unlimited library, quotes, full stats, CSV export, and backup &amp; restore are yours.':'Unlimited library, the quotes collection, full stats, CSV export, and backup &amp; restore — <b>$0.99, one time</b>. No subscription, ever.';
+  chip.textContent='INCLUDED';chip.classList.toggle('owned',true);
+  $('unlockline').textContent='Everything is included — no in-app purchases, nothing held back.';
+  $('proline').innerHTML='Everything is included: unlimited library, quotes, full stats, CSV export, and backup &amp; restore.';
   $('th-dark').classList.toggle('on',S.theme!=='light');$('th-light').classList.toggle('on',S.theme==='light');
   $('op-home').classList.toggle('on',S.openOn!=='library');$('op-lib').classList.toggle('on',S.openOn==='library');
-  billingNote();
   renderRemind();
 }
-function billingNote(){var bn=$('billingnote');if(!bn)return;var b=window.__billing;
-  if(isPro()){bn.textContent='Pro owned — thank you.';return}
-  if(!b){bn.textContent='';return}
-  if(b.status==='unavailable')bn.textContent="The App Store isn't reachable on this device, so checkout is unavailable here.";
-  else if(b.price)bn.textContent='One-time price via the App Store: '+b.price;
-  else bn.textContent='';}
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true);renderMore()}catch(e){}};
-
+window.__onBilling=function(){};
 /* ---------- book form ---------- */
 function paintColors(){$('bf-colors').innerHTML=COLORS.map(function(c){return '<button class="swatch'+(c===formColor?' on':'')+'" data-color="'+c+'" style="background:'+c+'" aria-label="cover color"></button>'}).join('');
   document.querySelectorAll('#bf-colors .swatch').forEach(function(el){el.addEventListener('click',function(){formColor=el.dataset.color;paintColors()})})}
@@ -540,7 +521,7 @@ function saveBook(){
   var fmt=$('bf-format').value,units=parseInt($('bf-units').value,10)||0,status=$('bf-status').value;
   if(editId){var b=bookById(editId);b.title=title;b.author=$('bf-author').value.trim();b.format=fmt;b.totalUnits=units;b.isbn=$('bf-isbn').value.trim();b.color=formColor;setStatus(b,status);b.updatedAt=Date.now();save();closeSheets();render();toast('Book saved')}
   else{
-    if(!isPro()&&S.books.length>=10){closeSheets();go('more');toast('Free holds 10 books — Pro is unlimited');return}
+    if(!isPro()&&S.books.length>=10){closeSheets();go('more');toast('Library is unlimited');return}
     var nb={id:uid(),title:title,author:$('bf-author').value.trim(),format:fmt,totalUnits:units,isbn:$('bf-isbn').value.trim(),color:formColor,status:'want',rating:0,notes:'',quotes:[],currentPage:0,createdAt:Date.now(),updatedAt:Date.now(),finishedAt:null};
     setStatus(nb,status);S.books.push(nb);save();closeSheets();curBook=nb.id;go('book');toast('Added to your library');
   }
@@ -651,8 +632,6 @@ document.addEventListener('click',function(e){
   else if(act==='export-csv')exportCsv();
   else if(act==='backup')doBackup();
   else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');go('more');return}$('restorefile').click()}
-  else if(act==='buy'){try{BillingBridge.buy()}catch(x){toast('Checkout unavailable here')}}
-  else if(act==='restore-purchase'){try{BillingBridge.restore();toast('Purchase status refreshed')}catch(x){toast('Checkout unavailable here')}}
   else if(act==='theme-dark'){S.theme='dark';save();applyTheme();renderMore()}
   else if(act==='theme-light'){S.theme='light';save();applyTheme();renderMore()}
   else if(act==='open-home'){S.openOn='home';save();renderMore();toast('Opens on Home')}
